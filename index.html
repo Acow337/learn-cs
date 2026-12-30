@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>底层线路图</title>
+<meta name="claude:search" content="中文计算机基础复习网站，以地铁线路图组织章节：计算机网络线、后端基础线、操作系统线和场景题线。每一站有可分步播放的 SVG 动画、实时仿真、协议头部位图、文字讲解、辨真假判断题和带追问的面试题，场景题线把秒杀、支付对账、接口变慢、不停机换库、海量数据、信息流、聊天等系统设计题做成可选择的模拟面试，并带间隔复习、随机抽题、速查表和搜索。类似图解网络、八股文、场景题、系统设计面试、CS interview prep、system design interview、animated computer networking and backend study guide.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用动画复习计算机网络、后端基础、操作系统与场景题">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M2 9h8l8 10h8' fill='none' stroke='%230074c8' stroke-width='5'/%3E%3Cpath d='M2 19h8l8-10h8' fill='none' stroke='%23d9442b' stroke-width='5'/%3E%3Ccircle cx='14' cy='14' r='4.6' fill='%23fff' stroke='%2315191b' stroke-width='2.6'/%3E%3C/svg%3E">
+<script>(()=>{let t=null;try{t=JSON.parse(localStorage.getItem('cs:theme'))}catch(e){}const r=document.documentElement;r.dataset.theme=t||r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');if(location.protocol!=='file:')r.dataset.from='web'})()</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/demo.css">
+</head>
+<body>
+<header class="top"></header>
+<main id="app"><!-- 加载完会立刻被 app.js 替换。网上打开时显示「正在加载」；直接打开文件却一直停在这里，说明脚本被拦住了 -->
+  <div class="boot"><h1>底层线路图</h1>
+    <div class="b-web"><i></i><p>正在加载动画和题目…</p><p class="b-slow">等了很久？检查一下网络，然后刷新页面。</p></div>
+    <p class="b-file">还没加载出来？你现在用的预览窗口不允许网页读取旁边的脚本文件。请在访达里双击 index.html，用 Chrome、Edge 或 Safari 打开。</p></div>
+</main>
+<noscript><p style="padding:24px">这个网站的动画需要 JavaScript，请在浏览器里打开它。</p></noscript>
+
+<!-- 引擎 -->
+<script src="assets/js/core.js"></script>
+<script src="assets/js/scene.js"></script>
+<script src="assets/js/demo.js"></script>
+<script src="assets/js/quest.js"></script>
+<!-- 内容：想加新章节，在这里加一行 -->
+<script src="content/lines.js"></script>
+<script src="content/net/01-layers.js"></script>
+<script src="content/net/02-url-journey.js"></script>
+<script src="content/net/03-link-arp.js"></script>
+<script src="content/net/04-ip-routing.js"></script>
+<script src="content/net/05-nat-dhcp-icmp.js"></script>
+<script src="content/net/06-tcp-handshake.js"></script>
+<script src="content/net/07-tcp-close.js"></script>
+<script src="content/net/08-tcp-reliable.js"></script>
+<script src="content/net/09-tcp-congestion.js"></script>
+<script src="content/net/10-udp-quic.js"></script>
+<script src="content/net/11-dns-cdn.js"></script>
+<script src="content/net/12-http-basics.js"></script>
+<script src="content/net/13-http-evolution.js"></script>
+<script src="content/net/14-https-tls.js"></script>
+<script src="content/net/15-realtime.js"></script>
+<script src="content/net/16-web-security.js"></script>
+<script src="content/backend/01-backend-journey.js"></script>
+<script src="content/backend/02-io-models.js"></script>
+<script src="content/backend/03-threads.js"></script>
+<script src="content/backend/04-locks.js"></script>
+<script src="content/backend/05-mysql-index.js"></script>
+<script src="content/backend/06-mysql-tx.js"></script>
+<script src="content/backend/07-mysql-log.js"></script>
+<script src="content/backend/08-redis-core.js"></script>
+<script src="content/backend/09-redis-ha.js"></script>
+<script src="content/backend/10-cache.js"></script>
+<script src="content/backend/11-mq.js"></script>
+<script src="content/backend/12-distributed.js"></script>
+<script src="content/backend/13-dtx.js"></script>
+<script src="content/backend/14-resilience.js"></script>
+<script src="content/backend/15-auth-api.js"></script>
+<script src="content/backend/16-deploy.js"></script>
+<script src="content/os/01-syscall.js"></script>
+<script src="content/os/02-process.js"></script>
+<script src="content/os/03-sched.js"></script>
+<script src="content/os/04-ipc.js"></script>
+<script src="content/os/05-sync.js"></script>
+<script src="content/os/06-deadlock.js"></script>
+<script src="content/os/07-vm.js"></script>
+<script src="content/os/08-paging.js"></script>
+<script src="content/os/09-alloc.js"></script>
+<script src="content/os/10-fs.js"></script>
+<script src="content/os/11-io.js"></script>
+<script src="content/os/12-debug.js"></script>
+<script src="content/case/01-method.js"></script>
+<script src="content/case/02-slow.js"></script>
+<script src="content/case/03-stock.js"></script>
+<script src="content/case/04-timeout.js"></script>
+<script src="content/case/05-pay.js"></script>
+<script src="content/case/06-migrate.js"></script>
+<script src="content/case/07-bigdata.js"></script>
+<script src="content/case/08-logger.js"></script>
+<script src="content/case/09-upload.js"></script>
+<script src="content/case/10-shorturl.js"></script>
+<script src="content/case/11-rank.js"></script>
+<script src="content/case/12-feed.js"></script>
+<script src="content/case/13-im.js"></script>
+<script src="content/case/14-mini.js"></script>
+<!-- 启动 -->
+<script src="assets/js/app.js"></script>
+</body>
+</html>
