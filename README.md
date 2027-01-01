@@ -1,6 +1,6 @@
 # 底层线路图
 
-用动画复习计算机基础的网站。已通车四条线：**计算机网络** 16 站、**后端基础** 16 站、**操作系统** 12 站、**场景题** 14 站，一共 58 站、244 个演示、313 组拷打。
+用动画复习计算机基础的网站。已通车五条线：**计算机网络** 16 站、**后端基础** 16 站、**操作系统** 12 站、**运维与 DevOps** 17 站、**场景题** 14 站，一共 75 站、327 个演示、440 组拷打。
 Agent 开发线已经画在图上，还没开工。
 
 ## 怎么打开
@@ -34,10 +34,11 @@ Agent 开发线已经画在图上，还没开工。
 
 ```text
 index.html            入口，按顺序引入下面的脚本
-content/lines.js      五条线的信息，首页线路图的坐标
+content/lines.js      六条线的信息，首页线路图的坐标
 content/net/          计算机网络，一站一个文件
 content/backend/      后端基础，一站一个文件
 content/os/           操作系统，一站一个文件
+content/ops/          运维与 DevOps，一站一个文件
 content/case/         场景题，一题一个文件
 assets/js/core.js     正文解析、代码高亮、存储、间隔重复
 assets/js/scene.js    动画舞台：图形、飞行、时序图、可暂停的时钟
@@ -159,7 +160,11 @@ CS.quest('case-demo-quest', {
 | 协议头位图 | `content/net/04-ip-routing.js` |
 | 甘特图、能改输入的算法对比 | `content/os/03-sched.js`、`content/os/08-paging.js` |
 | 能敲命令的小终端 | `content/os/10-fs.js` |
-| 看输出猜病根的小测验 | `content/os/12-debug.js` |
+| 看输出猜病根的小测验 | `content/os/12-debug.js`；只填题目就能用的 `CS.caseQuiz` 在 `content/ops/06-k8s.js` |
+| 不停对账的循环，能拔电源、能关掉控制面 | `content/ops/06-k8s.js`、`content/ops/10-iac.js` |
+| 真的能敲的命令流水线 | `content/ops/11-linux.js` |
+| 拖动滑块重算的曲线和告警 | `content/ops/13-metrics.js`、`content/ops/15-sre.js` |
+| 写一条规则，马上看它放行了谁 | `content/ops/16-security.js` |
 | 能点格子的状态机、会转的时间轮 | `content/case/05-pay.js`、`content/case/04-timeout.js` |
 | 能点击的地图、柱状图 | `content/case/14-mini.js` |
 

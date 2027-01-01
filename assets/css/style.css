@@ -5,7 +5,7 @@
   --ink: #15191b; --ink2: #4c5558; --ink3: #737d80;
   --rule: #dcdfda;
   --sign: #1b2022; --sign-ink: #fff; --sign-mut: #a9b2b4;
-  --N: #0074c8; --B: #d9442b; --O: #00875a; --A: #8145a5; --S: #8a5a2b;
+  --N: #0074c8; --B: #d9442b; --O: #00875a; --A: #8145a5; --S: #8a5a2b; --D: #c2327c;
   --exit: #ffd200; --exit-ink: #15191b;
   --mark: #ffe98a;
   --stage: #f8f9f6; --panel: #fff;
@@ -23,7 +23,7 @@
   --ink: #e8ecea; --ink2: #b0b9b9; --ink3: #869091;
   --rule: #2c3335;
   --sign: #23292b; --sign-ink: #fff; --sign-mut: #a3adae;
-  --N: #3fa2ee; --B: #f0705a; --O: #35bd88; --A: #b581d6; --S: #cf9a63;
+  --N: #3fa2ee; --B: #f0705a; --O: #35bd88; --A: #b581d6; --S: #cf9a63; --D: #f07ab4;
   --mark: #6a5806;
   --stage: #171c1e; --panel: #1f2527;
   --code-bg: #1a1f21;
@@ -50,7 +50,7 @@ h1, h2, h3 { text-wrap: balance; }
 code { font: .88em/1.5 var(--mono); background: var(--bg3); padding: .12em .38em; border-radius: 4px; overflow-wrap: anywhere; }
 mark { background: linear-gradient(transparent 58%, var(--mark) 58%); color: inherit; padding: 0 .08em; }
 b, strong { font-weight: 650; }
-.N { --line: var(--N); } .B { --line: var(--B); } .O { --line: var(--O); } .A { --line: var(--A); } .S { --line: var(--S); }
+.N { --line: var(--N); } .B { --line: var(--B); } .O { --line: var(--O); } .A { --line: var(--A); } .S { --line: var(--S); } .D { --line: var(--D); }
 
 /* ---------- 顶栏 ---------- */
 .top { position: sticky; top: 0; z-index: 40; height: 56px; display: flex; align-items: center; gap: 6px; padding: 0 max(20px, env(safe-area-inset-left)); background: var(--bg); border-bottom: 1px solid var(--rule); }

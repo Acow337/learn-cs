@@ -73,7 +73,7 @@
     s += '<g transform="translate(1034 62)">';
     CS.lines.forEach((l, i) => {
       const all = inLine(l.id), n = all.filter(c => isDone(c.id)).length;
-      s += '<g transform="translate(0 ' + i * 62 + ')"><rect width="26" height="26" rx="5" fill="var(--' + l.id + ')"/><text x="13" y="19" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--on);font-family:var(--num)">' + l.id + '</text><text x="38" y="12" font-size="15.500" font-weight="650">' + l.name + '</text><text x="38" y="31" font-size="13" style="fill:var(--ink2)">' + (l.plan ? '规划中' : '掌握 ' + n + ' / ' + all.length + ' 站') + '</text></g>';
+      s += '<g transform="translate(0 ' + i * 53 + ')"><rect width="26" height="26" rx="5" fill="var(--' + l.id + ')"/><text x="13" y="19" text-anchor="middle" font-size="16" font-weight="700" style="fill:var(--on);font-family:var(--num)">' + l.id + '</text><text x="38" y="12" font-size="15.500" font-weight="650">' + l.name + '</text><text x="38" y="31" font-size="13" style="fill:var(--ink2)">' + (l.plan ? '规划中' : '掌握 ' + n + ' / ' + all.length + ' 站') + '</text></g>';
     });
     return s + '</g></svg>';
   }
